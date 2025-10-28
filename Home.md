@@ -1,3 +1,3 @@
 Welcome to the amiga-linux wiki!
 
-[Paolo Pisati guide](ppisati-guide)
+[Paolo Pisati guide](Get‐Started ‐ guide by Paolo Pisati)
